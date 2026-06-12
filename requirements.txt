@@ -1,0 +1,7 @@
+transformers==4.57.6
+accelerate
+bitsandbytes
+torch
+gradio
+pandas
+huggingface_hub

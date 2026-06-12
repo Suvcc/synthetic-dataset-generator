@@ -1,0 +1,17 @@
+[project]
+name = "synthetic-data-gen"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.14.0",
+    "bitsandbytes>=0.49.2",
+    "gradio>=6.17.3",
+    "huggingface-hub>=0.36.2",
+    "jupyter>=1.1.1",
+    "pandas>=3.0.3",
+    "python-dotenv>=1.2.2",
+    "torch>=2.12.0",
+    "transformers==4.57.6",
+]
